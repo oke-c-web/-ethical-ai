@@ -6,7 +6,7 @@
 * yes but most time AI.
 
 # Can you explain code you've submitted without AI's help?
-*  yes i con. 
+*  yes i can. 
 
 # What would happen if AI was unavailable during an exam or job test?
 * with the knowledge i have achieved i will make an attempt.
