@@ -1,17 +1,20 @@
 # Step 1 - Do it yourself
 
-# 1. Write pseudocode for a function that checks if a string is a palindrom
- 
- FUNCTION is _palindrome(text):
+# 1. Write pseudocode for a function that checks if a string is a palindrome.
 
-  text = text.lower()
-  text = text with all spaces removed
-  reverse = text [::-1]
- 
-  IF reverse == text:
-     RETURN  true
-  ELSE:
-     RETURN false
+FUNCTION is_palindrome(s):
+    # Step 1: Clean the string
+    SET cleaned_s TO empty string
+    FOR each character c IN s:
+        IF c is a letter or number:
+            APPEND lowercase of c TO cleaned_s
+
+    # Step 2: Check if cleaned string is equal to its reverse
+    IF cleaned_s is equal to reverse of cleaned_s:
+        RETURN True
+    ELSE:
+        RETURN False
+        
 
 # 2. Implement your solution in Python.
 
