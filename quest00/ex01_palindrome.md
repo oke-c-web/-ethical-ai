@@ -19,33 +19,21 @@
 
 # 4. Add comments explaining your reasoning.
 
-def is_palindrome(text):
+def is_palindrome(s):
+  # Clean the string by removing spaces and converting to lowercase for a robust check
+  cleaned_s = "".join(char.lower() for char in s if char.isalnum())
 
- # Convert to lowercase
-  text = text.lower()
+  # Compare the cleaned string with its reverse
+  return cleaned_s == cleaned_s[::-1]
 
-  # Convert to lowercase
-  text = text.replace(" ", "")
+# Examples:
+print(f"'racecar': {is_palindrome('racecar')}")
+print(f"'A man, a plan, a canal, Panama': {is_palindrome('A man, a plan, a canal, Panama')}")
+print(f"'hello': {is_palindrome('hello')}")
 
-  # Reverse the text
-  reverse = text [::-1]
 
-  # Check if palindrome
-  if reverse == text:
-     return True
-  else:
-     return False
 
-# Example Usage:
-str1 = "racecar"
-str2 = "A man, a plan, a canal, Panama"
-str3 = "hello"
 
-print(f"'{str1}' is a palindrome: {is_palindrome(str1)}")
-print(f"'{str2}' is a palindrome: {is_palindrome(str2)}")
-print(f"'{str3}' is a palindrome: {is_palindrome(str3)}")
-
-# Step 2 - Use AI to learn
 
 
 
