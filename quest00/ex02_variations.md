@@ -34,4 +34,4 @@ print(f"'hello': {is_palindrome('hello')}")
 
 # Reflect on what AI added that you didn't consider initially.
 
-* 
+* it uses two pointers (left and right) starting from the beginning and end of the string to compare characters while moving toward the center.
